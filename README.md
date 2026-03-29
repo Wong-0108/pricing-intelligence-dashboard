@@ -1,4 +1,4 @@
-# Calibrax Pricing Intelligence Dashboard
+# Pricing Intelligence Dashboard
 
 A local-first AI-enhanced pricing intelligence prototype for merchandisers.
 

@@ -2,12 +2,12 @@ import streamlit as st
 from utils.db import load_product_summary
 
 st.set_page_config(
-    page_title="Calibrax Pricing Intelligence",
+    page_title="Pricing Intelligence Dashboard",
     page_icon="📊",
     layout="wide"
 )
 
-st.title("📊 Calibrax Pricing Intelligence Dashboard")
+st.title("📊 Pricing Intelligence Dashboard")
 st.caption("AI-powered pricing intelligence prototype for merchandisers")
 
 df = load_product_summary().copy()
